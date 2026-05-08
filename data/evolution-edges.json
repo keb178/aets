@@ -1,0 +1,242 @@
+[
+  {
+    "id": "e1",
+    "source": "expert-system",
+    "target": "symbolic-ai",
+    "label": "应用实践",
+    "relationType": "inherits",
+    "description": "专家系统是符号主义方法论的具体应用实践。"
+  },
+  {
+    "id": "e2",
+    "source": "perceptron",
+    "target": "bp-neural-network",
+    "label": "演进",
+    "relationType": "inherits",
+    "description": "BP 算法解决了感知机的局限性。"
+  },
+  {
+    "id": "e3",
+    "source": "bp-neural-network",
+    "target": "cnn",
+    "label": "架构突破",
+    "relationType": "inspires",
+    "description": "CNN 在 BP 神经网络基础上引入卷积和池化操作。"
+  },
+  {
+    "id": "e4",
+    "source": "cnn",
+    "target": "alexnet",
+    "label": "规模化",
+    "relationType": "inherits",
+    "description": "AlexNet 将 CNN 扩展到更深更宽架构。"
+  },
+  {
+    "id": "e5",
+    "source": "cnn",
+    "target": "resnet",
+    "label": "深化",
+    "relationType": "inherits",
+    "description": "ResNet 引入残差连接使极深网络可训练。"
+  },
+  {
+    "id": "e6",
+    "source": "cnn",
+    "target": "lstm",
+    "label": "并行分支",
+    "relationType": "inspires",
+    "description": "CNN 催生了 RNN/LSTM 在时序建模中的发展。"
+  },
+  {
+    "id": "e7",
+    "source": "lstm",
+    "target": "attention",
+    "label": "突破",
+    "relationType": "breakthrough",
+    "description": "注意力机制解决了 LSTM 的信息瓶颈问题。"
+  },
+  {
+    "id": "e8",
+    "source": "attention",
+    "target": "transformer-2017",
+    "label": "架构革命",
+    "relationType": "breakthrough",
+    "description": "Transformer 完全基于注意力机制。"
+  },
+  {
+    "id": "e9",
+    "source": "transformer-2017",
+    "target": "bert",
+    "label": "双向编码",
+    "relationType": "inherits",
+    "description": "BERT 使用 Transformer 编码器进行双向语言建模。"
+  },
+  {
+    "id": "e10",
+    "source": "transformer-2017",
+    "target": "gpt",
+    "label": "自回归生成",
+    "relationType": "inherits",
+    "description": "GPT 使用 Transformer 解码器进行自回归语言生成。"
+  },
+  {
+    "id": "e11",
+    "source": "transformer-2017",
+    "target": "vit",
+    "label": "跨模态",
+    "relationType": "breakthrough",
+    "description": "ViT 将 Transformer 应用于视觉领域。"
+  },
+  {
+    "id": "e12",
+    "source": "gpt",
+    "target": "chatgpt",
+    "label": "产品化",
+    "relationType": "inherits",
+    "description": "ChatGPT 将 GPT 模型进行 RLHF 对齐并包装为对话产品。"
+  },
+  {
+    "id": "e13",
+    "source": "chatgpt",
+    "target": "rlhf",
+    "label": "对齐技术",
+    "relationType": "inspires",
+    "description": "RLHF 是 ChatGPT 背后的人类偏好对齐技术。"
+  },
+  {
+    "id": "e14",
+    "source": "chatgpt",
+    "target": "tool-use",
+    "label": "能力扩展",
+    "relationType": "inspires",
+    "description": "Tool Use 将 LLM 从对话工具扩展为行动系统。"
+  },
+  {
+    "id": "e15",
+    "source": "tool-use",
+    "target": "agent",
+    "label": "集成升级",
+    "relationType": "inherits",
+    "description": "Agent 整合了 LLM+工具+记忆实现自主行动。"
+  },
+  {
+    "id": "e16",
+    "source": "agent",
+    "target": "industrial-ai-agent",
+    "label": "领域专用",
+    "relationType": "inherits",
+    "description": "Industrial Agent 将通用 Agent 框架应用到工业。"
+  },
+  {
+    "id": "e17",
+    "source": "rag",
+    "target": "agent",
+    "label": "知识支撑",
+    "relationType": "inspires",
+    "description": "RAG 为 Agent 提供外部知识检索能力。"
+  },
+  {
+    "id": "e18",
+    "source": "phm",
+    "target": "predictive-maintenance",
+    "label": "应用分支",
+    "relationType": "inherits",
+    "description": "预测性维护是 PHM 在维护决策中的具体应用。"
+  },
+  {
+    "id": "e19",
+    "source": "digital-twin",
+    "target": "industrial-copilot",
+    "label": "数据基础",
+    "relationType": "inspires",
+    "description": "Digital Twin 为 Copilot 提供实时数据。"
+  },
+  {
+    "id": "e20",
+    "source": "cnn",
+    "target": "industrial-anomaly-detection",
+    "label": "视觉应用",
+    "relationType": "inspires",
+    "description": "CNN 是工业异常检测的核心技术。"
+  },
+  {
+    "id": "e21",
+    "source": "lstm",
+    "target": "time-series-forecasting",
+    "label": "时序应用",
+    "relationType": "inspires",
+    "description": "LSTM 广泛应用于工业时序预测。"
+  },
+  {
+    "id": "e22",
+    "source": "transformer-2017",
+    "target": "time-series-forecasting",
+    "label": "新一代",
+    "relationType": "breakthrough",
+    "description": "Transformer 架构被引入时序预测。"
+  },
+  {
+    "id": "e23",
+    "source": "edge-ai",
+    "target": "industrial-embodied-ai",
+    "label": "现场部署",
+    "relationType": "inspires",
+    "description": "边缘 AI 为具身智能提供现场实时推理能力。"
+  },
+  {
+    "id": "e24",
+    "source": "multimodal-ai",
+    "target": "industrial-embodied-ai",
+    "label": "感知融合",
+    "relationType": "inspires",
+    "description": "多模态 AI 为具身智能提供感知和理解能力。"
+  },
+  {
+    "id": "e25",
+    "source": "alexnet",
+    "target": "transfer-learning",
+    "label": "预训练范式",
+    "relationType": "inspires",
+    "description": "AlexNet 推动了预训练+微调范式的普及。"
+  },
+  {
+    "id": "e26",
+    "source": "gan",
+    "target": "multimodal-ai",
+    "label": "生成能力",
+    "relationType": "inspires",
+    "description": "GAN 影响了多模态 AI 的生成方法。"
+  },
+  {
+    "id": "e27",
+    "source": "decision-tree",
+    "target": "random-forest",
+    "label": "集成升级",
+    "relationType": "inherits",
+    "description": "随机森林通过 Bagging 集成多棵决策树提升性能。"
+  },
+  {
+    "id": "e28",
+    "source": "random-forest",
+    "target": "ensemble-learning",
+    "label": "范式确立",
+    "relationType": "inherits",
+    "description": "随机森林推动了集成学习作为独立方法论的确立。"
+  },
+  {
+    "id": "e29",
+    "source": "svm",
+    "target": "deep-learning",
+    "label": "替代",
+    "relationType": "replaces",
+    "description": "深度学习在多数任务上取代了 SVM。"
+  },
+  {
+    "id": "e30",
+    "source": "self-supervised-learning",
+    "target": "rag",
+    "label": "表示学习",
+    "relationType": "inspires",
+    "description": "自监督学习推动了更好的文本/图像表示。"
+  }
+]

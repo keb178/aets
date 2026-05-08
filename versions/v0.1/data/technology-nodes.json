@@ -1,0 +1,370 @@
+[
+  {
+    "id": "turing-test",
+    "name": "图灵测试",
+    "era": "early-ai",
+    "year": 1950,
+    "summary": "提出判断机器是否具有智能的经典思想实验方法。",
+    "influence": 9
+  },
+  {
+    "id": "symbolic-ai",
+    "name": "符号主义",
+    "era": "early-ai",
+    "year": 1956,
+    "summary": "认为智能可以通过符号操作和逻辑推理来实现。",
+    "influence": 10
+  },
+  {
+    "id": "perceptron",
+    "name": "感知机",
+    "era": "early-ai",
+    "year": 1957,
+    "summary": "最早的人工神经网络模型，奠定了深度学习的基础。",
+    "influence": 9
+  },
+  {
+    "id": "expert-system",
+    "name": "专家系统",
+    "era": "early-ai",
+    "year": 1970,
+    "summary": "基于规则和知识库的AI系统，最早实现商业价值的AI技术。",
+    "influence": 8
+  },
+  {
+    "id": "state-space-search",
+    "name": "状态空间搜索",
+    "era": "early-ai",
+    "year": 1960,
+    "summary": "通过搜索状态空间来解决问题的基础AI方法。",
+    "influence": 8
+  },
+  {
+    "id": "knowledge-representation",
+    "name": "知识表示",
+    "era": "early-ai",
+    "year": 1970,
+    "summary": "研究如何将人类知识形式化编码以便计算机处理。",
+    "influence": 7
+  },
+  {
+    "id": "bp-neural-network",
+    "name": "BP神经网络",
+    "era": "machine-learning",
+    "year": 1986,
+    "summary": "反向传播算法使多层神经网络训练成为可能。",
+    "influence": 10
+  },
+  {
+    "id": "svm",
+    "name": "SVM支持向量机",
+    "era": "machine-learning",
+    "year": 1995,
+    "summary": "基于最大间隔分类原理的强分类器。",
+    "influence": 8
+  },
+  {
+    "id": "decision-tree",
+    "name": "决策树",
+    "era": "machine-learning",
+    "year": 1984,
+    "summary": "基于树状决策规则的可解释机器学习模型。",
+    "influence": 7
+  },
+  {
+    "id": "random-forest",
+    "name": "随机森林",
+    "era": "machine-learning",
+    "year": 2001,
+    "summary": "通过集成多棵决策树提升预测精度和鲁棒性。",
+    "influence": 7
+  },
+  {
+    "id": "ensemble-learning",
+    "name": "集成学习",
+    "era": "machine-learning",
+    "year": 1990,
+    "summary": "通过组合多个模型提升整体预测性能。",
+    "influence": 8
+  },
+  {
+    "id": "knn",
+    "name": "K近邻算法",
+    "era": "machine-learning",
+    "year": 1967,
+    "summary": "基于样本相似度的惰性学习方法。",
+    "influence": 6
+  },
+  {
+    "id": "k-means",
+    "name": "K-Means聚类",
+    "era": "machine-learning",
+    "year": 1967,
+    "summary": "最经典的无监督学习聚类算法。",
+    "influence": 6
+  },
+  {
+    "id": "pca",
+    "name": "主成分分析PCA",
+    "era": "machine-learning",
+    "year": 1933,
+    "summary": "最经典的数据降维方法。",
+    "influence": 7
+  },
+  {
+    "id": "alexnet",
+    "name": "AlexNet",
+    "era": "deep-learning",
+    "year": 2012,
+    "summary": "第一个在大规模图像识别中取得突破的深度卷积神经网络。",
+    "influence": 10
+  },
+  {
+    "id": "cnn",
+    "name": "CNN卷积神经网络",
+    "era": "deep-learning",
+    "year": 1998,
+    "summary": "通过卷积操作处理网格状数据的神经网络架构。",
+    "influence": 9
+  },
+  {
+    "id": "gan",
+    "name": "GAN生成对抗网络",
+    "era": "deep-learning",
+    "year": 2014,
+    "summary": "通过生成器与判别器的对抗训练来生成逼真数据。",
+    "influence": 9
+  },
+  {
+    "id": "dqn",
+    "name": "DQN深度Q网络",
+    "era": "deep-learning",
+    "year": 2013,
+    "summary": "将深度学习与强化学习结合，实现端到端游戏智能。",
+    "influence": 8
+  },
+  {
+    "id": "transfer-learning",
+    "name": "迁移学习",
+    "era": "deep-learning",
+    "year": 2014,
+    "summary": "将预训练模型的知识迁移到新任务。",
+    "influence": 9
+  },
+  {
+    "id": "resnet",
+    "name": "ResNet残差网络",
+    "era": "deep-learning",
+    "year": 2015,
+    "summary": "通过残差连接解决极深网络的退化问题。",
+    "influence": 9
+  },
+  {
+    "id": "reinforcement-learning",
+    "name": "强化学习",
+    "era": "deep-learning",
+    "year": 1989,
+    "summary": "通过与环境交互、试错学习来优化决策策略。",
+    "influence": 8
+  },
+  {
+    "id": "attention",
+    "name": "Attention注意力机制",
+    "era": "transformer",
+    "year": 2014,
+    "summary": "让模型在处理序列时关注重要部分。",
+    "influence": 9
+  },
+  {
+    "id": "transformer-2017",
+    "name": "Transformer",
+    "era": "transformer",
+    "year": 2017,
+    "summary": "基于纯注意力机制的序列建模架构。",
+    "influence": 10
+  },
+  {
+    "id": "bert",
+    "name": "BERT",
+    "era": "transformer",
+    "year": 2018,
+    "summary": "基于Transformer的双向预训练语言模型。",
+    "influence": 9
+  },
+  {
+    "id": "gpt",
+    "name": "GPT",
+    "era": "transformer",
+    "year": 2018,
+    "summary": "基于Transformer的自回归语言模型。",
+    "influence": 10
+  },
+  {
+    "id": "vit",
+    "name": "ViT视觉Transformer",
+    "era": "transformer",
+    "year": 2020,
+    "summary": "将Transformer直接应用于图像分类。",
+    "influence": 8
+  },
+  {
+    "id": "self-supervised-learning",
+    "name": "自监督学习",
+    "era": "transformer",
+    "year": 2018,
+    "summary": "通过预训练任务从数据本身学习表示。",
+    "influence": 8
+  },
+  {
+    "id": "seq2seq",
+    "name": "Seq2Seq序列到序列",
+    "era": "transformer",
+    "year": 2014,
+    "summary": "编码器-解码器框架。",
+    "influence": 8
+  },
+  {
+    "id": "lstm",
+    "name": "LSTM长短期记忆网络",
+    "era": "transformer",
+    "year": 1997,
+    "summary": "通过门控机制解决RNN的长距离依赖问题。",
+    "influence": 8
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "era": "llm-agent",
+    "year": 2022,
+    "summary": "OpenAI发布的对话式大语言模型。",
+    "influence": 10
+  },
+  {
+    "id": "rlhf",
+    "name": "RLHF人类反馈强化学习",
+    "era": "llm-agent",
+    "year": 2022,
+    "summary": "使用人类反馈来微调语言模型。",
+    "influence": 8
+  },
+  {
+    "id": "rag",
+    "name": "RAG检索增强生成",
+    "era": "llm-agent",
+    "year": 2020,
+    "summary": "将外部知识检索与大语言模型结合。",
+    "influence": 8
+  },
+  {
+    "id": "tool-use",
+    "name": "ToolUse/FunctionCalling",
+    "era": "llm-agent",
+    "year": 2023,
+    "summary": "让LLM能够调用外部工具和API。",
+    "influence": 8
+  },
+  {
+    "id": "multimodal-ai",
+    "name": "MultimodalAI多模态AI",
+    "era": "llm-agent",
+    "year": 2023,
+    "summary": "能同时理解和生成多种模态内容的AI。",
+    "influence": 9
+  },
+  {
+    "id": "agent",
+    "name": "Agent智能体",
+    "era": "llm-agent",
+    "year": 2023,
+    "summary": "大语言模型驱动的自主智能体。",
+    "influence": 10
+  },
+  {
+    "id": "open-source-llm",
+    "name": "开源大语言模型",
+    "era": "llm-agent",
+    "year": 2023,
+    "summary": "通过开源推动AI民主化。",
+    "influence": 8
+  },
+  {
+    "id": "prompt-engineering",
+    "name": "提示工程",
+    "era": "llm-agent",
+    "year": 2022,
+    "summary": "通过设计提示词引导大语言模型。",
+    "influence": 6
+  },
+  {
+    "id": "industrial-copilot",
+    "name": "IndustrialCopilot",
+    "era": "industrial-ai",
+    "year": 2024,
+    "summary": "面向工业场景的AI辅助系统。",
+    "influence": 8
+  },
+  {
+    "id": "industrial-ai-agent",
+    "name": "IndustrialAIAgent",
+    "era": "industrial-ai",
+    "year": 2024,
+    "summary": "能自主执行工业任务的AI智能体。",
+    "influence": 9
+  },
+  {
+    "id": "phm",
+    "name": "PHM故障预测与健康管理",
+    "era": "industrial-ai",
+    "year": 2010,
+    "summary": "通过数据分析和AI预测设备故障。",
+    "influence": 8
+  },
+  {
+    "id": "predictive-maintenance",
+    "name": "PredictiveMaintenance预测性维护",
+    "era": "industrial-ai",
+    "year": 2015,
+    "summary": "利用AI预测设备故障。",
+    "influence": 7
+  },
+  {
+    "id": "digital-twin",
+    "name": "DigitalTwin数字孪生",
+    "era": "industrial-ai",
+    "year": 2017,
+    "summary": "物理系统的虚拟镜像。",
+    "influence": 8
+  },
+  {
+    "id": "edge-ai",
+    "name": "EdgeAI边缘AI",
+    "era": "industrial-ai",
+    "year": 2020,
+    "summary": "在边缘设备上运行AI推理。",
+    "influence": 8
+  },
+  {
+    "id": "industrial-embodied-ai",
+    "name": "IndustrialEmbodiedAI具身智能",
+    "era": "industrial-ai",
+    "year": 2024,
+    "summary": "将AI赋予物理形态。",
+    "influence": 9
+  },
+  {
+    "id": "industrial-anomaly-detection",
+    "name": "工业异常检测",
+    "era": "industrial-ai",
+    "year": 2020,
+    "summary": "利用AI检测工业缺陷。",
+    "influence": 7
+  },
+  {
+    "id": "time-series-forecasting",
+    "name": "工业时序预测",
+    "era": "industrial-ai",
+    "year": 2018,
+    "summary": "预测工业过程变量趋势。",
+    "influence": 7
+  }
+]

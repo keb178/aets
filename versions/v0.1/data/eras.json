@@ -1,0 +1,8 @@
+[
+  {"id":"early-ai","name":"早期 AI 时代","nameEn":"Early AI Era","period":"1950 – 1980","color":"#6B8FAD","borderColor":"#8DB5D0","bgColor":"rgba(107,143,173,0.12)","description":"AI 从思想萌芽到规则系统，奠定了人工智能的哲学和理论基础。"},
+  {"id":"machine-learning","name":"机器学习时代","nameEn":"Machine Learning Era","period":"1980 – 2010","color":"#85A98F","borderColor":"#A8C9B2","bgColor":"rgba(133,169,143,0.12)","description":"统计学习方法和数据驱动范式逐步取代规则系统，机器学习成为主流。"},
+  {"id":"deep-learning","name":"深度学习时代","nameEn":"Deep Learning Era","period":"2012 – 2017","color":"#C4904A","borderColor":"#E0B06A","bgColor":"rgba(196,144,74,0.12)","description":"深度神经网络在视觉、语音等任务上突破人类水平。"},
+  {"id":"transformer","name":"Transformer 时代","nameEn":"Transformer Era","period":"2017 – 2022","color":"#9B7EC9","borderColor":"#BDA3E3","bgColor":"rgba(155,126,201,0.12)","description":"注意力机制彻底重构了深度学习架构，统一了语言和视觉。"},
+  {"id":"llm-agent","name":"大模型与 Agent 时代","nameEn":"LLM & Agent Era","period":"2022 – 现在","color":"#C97070","borderColor":"#E59393","bgColor":"rgba(201,112,112,0.12)","description":"大语言模型和智能体技术让 AI 从工具走向行动者。"},
+  {"id":"industrial-ai","name":"工业 AI 时代","nameEn":"Industrial AI Era","period":"未来演进","color":"#D48A5E","borderColor":"#EFAC80","bgColor":"rgba(212,138,94,0.12)","description":"AI 进入工业现场，成为物理世界的智能操作系统。"}
+]
