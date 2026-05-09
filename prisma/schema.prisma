@@ -1,0 +1,171 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Event 事件表 ─────────────────────────────────────────────
+model Event {
+  id              String   @id @default(cuid())
+  title           String
+  slug            String   @unique
+  summary         String
+  content         String   @default("")
+  background      String   @default("")
+  impact          String   @default("")
+  eventDate       DateTime @map("event_date")
+  eventType       String   @map("event_type") // 理论提出, 论文发布, 模型发布, etc.
+  importanceScore Int      @default(1) @map("importance_score")
+  status          String   @default("draft") // draft, pending_review, published, archived, rejected
+  isFeatured      Boolean  @default(false) @map("is_featured")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  sources    EventSource[]
+  entities   EventEntity[]
+  tags       EventTag[]
+  relatedNews DailyNews[]
+
+  @@map("Event")
+}
+
+// ─── Source 来源表 ─────────────────────────────────────────────
+model Source {
+  id               String   @id @default(cuid())
+  title            String
+  url              String
+  platform         String   @default("") // arXiv, GitHub, X, news, blog, etc.
+  sourceType       String   @default("") @map("source_type") // paper, github, x, news, blog, etc.
+  author           String   @default("")
+  publishedAt      DateTime? @map("published_at")
+  collectedAt      DateTime @default(now()) @map("collected_at")
+  isOfficial       Boolean  @default(false) @map("is_official")
+  credibilityScore Int      @default(5) @map("credibility_score")
+  isBroken         Boolean  @default(false) @map("is_broken")
+  notes            String   @default("")
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  events EventSource[]
+
+  @@map("Source")
+}
+
+// ─── EventSource 事件来源关联表 ───────────────────────────────
+model EventSource {
+  id           String   @id @default(cuid())
+  eventId      String   @map("event_id")
+  sourceId     String   @map("source_id")
+  relationType String   @default("primary_source") @map("relation_type") // primary_source, supporting_source, discussion, etc.
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  event  Event  @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  source Source @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+
+  @@unique([eventId, sourceId])
+  @@map("EventSource")
+}
+
+// ─── Entity 实体表 ─────────────────────────────────────────────
+model Entity {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  entityType  String   @map("entity_type") // person, company, organization, paper, model, tool, github_project, dataset, concept
+  summary     String   @default("")
+  description String   @default("")
+  officialUrl String   @default("") @map("official_url")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  events EventEntity[]
+
+  @@map("Entity")
+}
+
+// ─── EventEntity 事件实体关联表 ───────────────────────────────
+model EventEntity {
+  id           String   @id @default(cuid())
+  eventId      String   @map("event_id")
+  entityId     String   @map("entity_id")
+  relationType String   @default("mentioned") @map("relation_type") // author, creator, company, publisher, related_model, etc.
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  event  Event  @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  entity Entity @relation(fields: [entityId], references: [id], onDelete: Cascade)
+
+  @@unique([eventId, entityId])
+  @@map("EventEntity")
+}
+
+// ─── DailyNews 每日资讯表 ─────────────────────────────────────
+model DailyNews {
+  id               String   @id @default(cuid())
+  title            String
+  summary          String   @default("")
+  url              String   @default("")
+  sourcePlatform   String   @default("") @map("source_platform")
+  sourceType       String   @default("") @map("source_type") // news, paper, github, model_release, etc.
+  category         String   @default("")
+  publishedAt      DateTime? @map("published_at")
+  collectedAt      DateTime @default(now()) @map("collected_at")
+  importanceScore  Int      @default(1) @map("importance_score")
+  isReviewed       Boolean  @default(false) @map("is_reviewed")
+  isAddedToTimeline Boolean @default(false) @map("is_added_to_timeline")
+  relatedEventId   String?  @map("related_event_id")
+  status           String   @default("pending") // pending, published, archived, duplicate
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  relatedEvent Event? @relation(fields: [relatedEventId], references: [id], onDelete: SetNull)
+  tags         NewsTag[]
+
+  @@map("DailyNews")
+}
+
+// ─── Tag 标签表 ───────────────────────────────────────────────
+model Tag {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  slug        String   @unique
+  description String   @default("")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  events EventTag[]
+  news   NewsTag[]
+
+  @@map("Tag")
+}
+
+// ─── EventTag 事件标签关联表 ─────────────────────────────────
+model EventTag {
+  id      String @id @default(cuid())
+  eventId String @map("event_id")
+  tagId   String @map("tag_id")
+
+  event Event @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  tag   Tag   @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@unique([eventId, tagId])
+  @@map("EventTag")
+}
+
+// ─── NewsTag 资讯标签关联表 ─────────────────────────────────
+model NewsTag {
+  id     String @id @default(cuid())
+  newsId String @map("news_id")
+  tagId  String @map("tag_id")
+
+  news DailyNews @relation(fields: [newsId], references: [id], onDelete: Cascade)
+  tag  Tag       @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@unique([newsId, tagId])
+  @@map("NewsTag")
+}
